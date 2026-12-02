@@ -22,8 +22,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   rawview, final_tour WAIVED for ce07cfd8 citing the polish re-show; story 6/6 fixed; the old trial
   `work/qa/svtest/manifest.tsv` retired to `.retired`). textcover `textcover.py work/qa build/strings.tsv` 3644/3644
   (20 relocated EXE strings whose addresses shifted re-shown in `work/qa/rawview_cov`).
-- **Next:** none for the agent. Player bug reports -> GitHub issues
-  (AGENTS.md), fix, rebuild, `tools/release.py --version 1.1`.
+- **Open bugs:** #1 softlock after the Level 2 teleporter in Chapter 4 (Rei unresponsive except L1
+  view; RetroArch/SwanStation). Filed 2026-12-03 with the bug template; triage comment records the
+  cleaned rebuild (sha1 ce07cfd8, 57/57), the suspects and the plan. Blocked on the player's
+  savestate/memory card and the JP-disc comparison; see the issue checklist.
+- **Next:** reproduce #1 once the state arrives (PCSX-Redux first, then SwanStation), fix, rebuild,
+  `tools/release.py --version 1.1`.
 - **Phase 8 closing pass (2026-11-22):**
   - Glyph-cap lint in `tools/batches.py check` (`glyph_cap`: ITEM BOX description 90, item name 27 = 30 less ": nn",
     SOL page 200; letters only, spaces/codes free; STATUS 00748 debug item exempt), test `test_glyph_cap`.
